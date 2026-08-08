@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Ask The Verse is an open-source, evidence-first Star Citizen knowledge assistant."
+    >
+    <meta name="theme-color" content="#07111f">
+    <title>Ask The Verse | Evidence for every jump</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="site-shell">
+      <header class="site-header" data-header>
+        <nav class="nav container" aria-label="Main navigation">
+          <a class="brand" href="#top" aria-label="Ask The Verse home">
+            <span class="brand-mark" aria-hidden="true">
+              <span>ATV</span>
+            </span>
+            <span class="brand-name">Ask The Verse</span>
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+            data-nav-toggle
+          >
+            <span class="sr-only">Open navigation</span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="#mission">Mission</a>
+            <a href="#experience">Experience</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#roadmap">Roadmap</a>
+            <a
+              class="nav-github"
+              href="https://github.com/Ask-The-Verse/Ask-The-Verse"
+            >
+              GitHub
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="hero" id="top">
+          <div class="hero-stars" aria-hidden="true"></div>
+          <div class="orbit-scene" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="planet"></div>
+            <div class="moon"></div>
+          </div>
+
+          <div class="container hero-grid">
+            <div class="hero-copy" data-reveal>
+              <div class="eyebrow">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open-source project in active development
+              </div>
+              <h1>
+                Ask the Verse.<br>
+                <span>Trust the answer.</span>
+              </h1>
+              <p class="hero-lede">
+                A Star Citizen knowledge assistant built to turn fragmented,
+                fast-changing game data into clear answers with sources, patch
+                context, and honest uncertainty.
+              </p>
+              <div class="hero-actions">
+                <a
+                  class="button button-primary"
+                  href="https://github.com/Ask-The-Verse/Ask-The-Verse"
+                >
+                  Explore the project
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+                <a class="button button-secondary" href="#mission">
+                  Read the mission
+                  <span aria-hidden="true">&#8595;</span>
+                </a>
+              </div>
+              <ul class="hero-signals" aria-label="Project priorities">
+                <li><span>01</span> Current Live data</li>
+                <li><span>02</span> Claim-level citations</li>
+                <li><span>03</span> English and Chinese</li>
+              </ul>
+            </div>
+
+            <div class="answer-preview" data-reveal>
+              <div class="preview-frame">
+                <div class="preview-topbar">
+                  <div class="preview-title">
+                    <span class="preview-glyph" aria-hidden="true"></span>
+                    <span>ASK THE VERSE</span>
+                  </div>
+                  <span class="live-badge">LIVE DATA</span>
+                </div>
+
+                <div class="question-block">
+                  <span class="message-label">YOU</span>
+                  <p>Compare the Cutlass Black and Freelancer for cargo.</p>
+                </div>
+
+                <div class="answer-block">
+                  <div class="answer-label">
+                    <span class="message-label">VERSE</span>
+                    <span class="verified-label">
+                      <span aria-hidden="true">&#10003;</span>
+                      Evidence checked
+                    </span>
+                  </div>
+                  <p class="answer-summary">
+                    The <strong>Freelancer</strong> carries more cargo, while
+                    the <strong>Cutlass Black</strong> trades capacity for
+                    easier vehicle access and a more open loading bay.
+                  </p>
+
+                  <div class="comparison-grid">
+                    <div class="ship-card">
+                      <span class="ship-index">01</span>
+                      <span class="ship-name">CUTLASS BLACK</span>
+                      <strong>46 <small>SCU</small></strong>
+                    </div>
+                    <div class="ship-card is-leading">
+                      <span class="ship-index">02</span>
+                      <span class="ship-name">FREELANCER</span>
+                      <strong>66 <small>SCU</small></strong>
+                    </div>
+                  </div>
+
+                  <div class="evidence-row">
+                    <span>Applicable patch</span>
+                    <strong>Current Live</strong>
+                    <button type="button" data-evidence-button>
+                      2 sources
+                      <span aria-hidden="true">+</span>
+                    </button>
+                  </div>
+                  <p class="preview-note">
+                    Illustrative product preview. Production data integrations
+                    are not yet live.
+                  </p>
+                </div>
+              </div>
+              <div class="preview-coordinate" aria-hidden="true">
+                SYS 03.14 / EVIDENCE LOCKED
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section mission-section" id="mission">
+          <div class="container">
+            <div class="section-heading split-heading" data-reveal>
+              <div>
+                <p class="section-kicker">01 / THE MISSION</p>
+                <h2>The Verse changes.<br>Answers should keep up.</h2>
+              </div>
+              <p>
+                Star Citizen knowledge lives across game files, official
+                releases, APIs, and community tools. It ages quickly, conflicts
+                often, and can be difficult to evaluate. Ask The Verse aims to
+                make that information usable without hiding where it came from.
+              </p>
+            </div>
+
+            <div class="mission-grid">
+              <article class="mission-card" data-reveal>
+                <span class="card-number">01</span>
+                <div class="card-symbol symbol-crosshair" aria-hidden="true"></div>
+                <h3>Useful, not vague</h3>
+                <p>
+                  Start with focused ship and component questions: specs,
+                  commerce, compatibility, and side-by-side comparisons.
+                </p>
+              </article>
+
+              <article class="mission-card" data-reveal>
+                <span class="card-number">02</span>
+                <div class="card-symbol symbol-evidence" aria-hidden="true"></div>
+                <h3>Evidence, not confidence</h3>
+                <p>
+                  Material claims should carry a source, observation date, and
+                  applicable Live patch. Missing or conflicting evidence should
+                  produce an explanation, not a guess.
+                </p>
+              </article>
+
+              <article class="mission-card" data-reveal>
+                <span class="card-number">03</span>
+                <div class="card-symbol symbol-language" aria-hidden="true">A/&#25991;</div>
+                <h3>Built for more pilots</h3>
+                <p>
+                  Ask in English or Chinese. Canonical game entities stay
+                  consistent while curated aliases make questions and answers
+                  natural in both languages.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section experience-section" id="experience">
+          <div class="container experience-grid">
+            <div class="experience-copy" data-reveal>
+              <p class="section-kicker">02 / THE EXPERIENCE</p>
+              <h2>One question in.<br>A traceable answer out.</h2>
+              <p>
+                The product is designed as a public, anonymous chat workspace.
+                It chooses the right approved capability for each question,
+                favors deterministic lookups for structured facts, and uses the
+                model to explain rather than invent.
+              </p>
+              <a
+                class="text-link"
+                href="https://github.com/Ask-The-Verse/Ask-The-Verse/blob/main/docs/ui-contract.md"
+              >
+                Read the UI contract
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+
+            <ol class="process-list" data-reveal>
+              <li>
+                <span class="process-number">01</span>
+                <div>
+                  <h3>Understand the question</h3>
+                  <p>
+                    Detect intent, language, entities, and ambiguity before
+                    spending tool or model budget.
+                  </p>
+                </div>
+                <span class="process-status">PLAN</span>
+              </li>
+              <li>
+                <span class="process-number">02</span>
+                <div>
+                  <h3>Query approved capabilities</h3>
+                  <p>
+                    Route to versioned local data, APIs, retrieval, or reviewed
+                    web collectors according to freshness needs.
+                  </p>
+                </div>
+                <span class="process-status">SEARCH</span>
+              </li>
+              <li>
+                <span class="process-number">03</span>
+                <div>
+                  <h3>Validate the evidence</h3>
+                  <p>
+                    Check source authority, patch, freshness, and conflicts
+                    before a result becomes an answer.
+                  </p>
+                </div>
+                <span class="process-status">VERIFY</span>
+              </li>
+              <li>
+                <span class="process-number">04</span>
+                <div>
+                  <h3>Answer with context</h3>
+                  <p>
+                    Return a concise explanation, typed result cards, and
+                    citations that remain available for inspection.
+                  </p>
+                </div>
+                <span class="process-status">ANSWER</span>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="section architecture-section" id="architecture">
+          <div class="container">
+            <div class="section-heading architecture-heading" data-reveal>
+              <div>
+                <p class="section-kicker">03 / THE SYSTEM</p>
+                <h2>Bounded by design.<br>Open to evolve.</h2>
+              </div>
+              <p>
+                The architecture separates the chat experience, orchestration,
+                capability contracts, and data providers. New sources can be
+                added without coupling the product to one model or integration.
+              </p>
+            </div>
+
+            <div class="architecture-map" data-reveal>
+              <div class="architecture-node node-user">
+                <span class="node-label">PUBLIC EDGE</span>
+                <strong>Web experience</strong>
+                <small>Anonymous bilingual chat</small>
+              </div>
+              <div class="architecture-connector" aria-hidden="true">
+                <span></span>
+              </div>
+              <div class="architecture-node node-agent">
+                <span class="node-label">GO BACKEND</span>
+                <strong>Bounded agent</strong>
+                <small>Plan, execute, validate</small>
+              </div>
+              <div class="architecture-connector" aria-hidden="true">
+                <span></span>
+              </div>
+              <div class="architecture-node node-gateway">
+                <span class="node-label">STABLE CONTRACTS</span>
+                <strong>Capability gateway</strong>
+                <small>Policy, budgets, evidence</small>
+              </div>
+              <div class="architecture-connector" aria-hidden="true">
+                <span></span>
+              </div>
+              <div class="architecture-node node-sources">
+                <span class="node-label">APPROVED SOURCES</span>
+                <strong>Provider plugins</strong>
+                <small>Database, APIs, RAG, web</small>
+              </div>
+            </div>
+
+            <div class="principles-grid">
+              <article data-reveal>
+                <span class="principle-code">P-01</span>
+                <h3>Provider-neutral</h3>
+                <p>
+                  Application code depends on shared LLM and capability
+                  contracts, not one hosted model or source.
+                </p>
+              </article>
+              <article data-reveal>
+                <span class="principle-code">P-02</span>
+                <h3>Tools with limits</h3>
+                <p>
+                  Explicit tool, time, retry, and cost budgets keep agent
+                  execution predictable and controllable.
+                </p>
+              </article>
+              <article data-reveal>
+                <span class="principle-code">P-03</span>
+                <h3>Typed results</h3>
+                <p>
+                  Structured JSON supports accessible cards, tables, evidence,
+                  and future interactive calculations.
+                </p>
+              </article>
+              <article data-reveal>
+                <span class="principle-code">P-04</span>
+                <h3>Replaceable storage</h3>
+                <p>
+                  SQLite supports launch while repository interfaces preserve a
+                  path to larger data systems.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section roadmap-section" id="roadmap">
+          <div class="container">
+            <div class="section-heading roadmap-heading" data-reveal>
+              <div>
+                <p class="section-kicker">04 / FLIGHT PLAN</p>
+                <h2>From working core<br>to public utility.</h2>
+              </div>
+              <p>
+                The repository currently proves the agent runtime in a terminal.
+                The next work connects real Star Citizen data and moves the
+                experience to the web.
+              </p>
+            </div>
+
+            <div class="roadmap-track">
+              <article class="roadmap-item is-current" data-reveal>
+                <div class="roadmap-marker">
+                  <span></span>
+                </div>
+                <div class="roadmap-meta">
+                  <span>NOW</span>
+                  <strong>CORE PROTOTYPE</strong>
+                </div>
+                <h3>Prove the agent loop</h3>
+                <p>
+                  A tested Go terminal application with OpenRouter-compatible
+                  streaming, typed tools, bounded tool rounds, and isolated
+                  in-memory chat sessions.
+                </p>
+                <ul>
+                  <li>Streaming model responses</li>
+                  <li>Tool contract validation</li>
+                  <li>Concurrent terminal sessions</li>
+                </ul>
+              </article>
+
+              <article class="roadmap-item" data-reveal>
+                <div class="roadmap-marker">
+                  <span></span>
+                </div>
+                <div class="roadmap-meta">
+                  <span>NEXT</span>
+                  <strong>DATA FOUNDATION</strong>
+                </div>
+                <h3>Connect the Verse</h3>
+                <p>
+                  Build the capability gateway, canonical ship and component
+                  records, source snapshots, evidence rules, and first approved
+                  data integrations.
+                </p>
+                <ul>
+                  <li>Live patch-aware records</li>
+                  <li>Commerce and specification data</li>
+                  <li>Source freshness and conflict policy</li>
+                </ul>
+              </article>
+
+              <article class="roadmap-item" data-reveal>
+                <div class="roadmap-marker">
+                  <span></span>
+                </div>
+                <div class="roadmap-meta">
+                  <span>THEN</span>
+                  <strong>PUBLIC WEB MVP</strong>
+                </div>
+                <h3>Open the comms</h3>
+                <p>
+                  Launch the anonymous Next.js chat experience with durable
+                  history, resumable streaming, bilingual answers, and an
+                  accessible evidence drawer.
+                </p>
+                <ul>
+                  <li>English and Chinese interface</li>
+                  <li>Claim-level citations</li>
+                  <li>Ship and component question families</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section closing-section">
+          <div class="closing-orbit" aria-hidden="true"></div>
+          <div class="container closing-content" data-reveal>
+            <p class="section-kicker">A CLEARER WAY THROUGH THE VERSE</p>
+            <h2>Answers that show<br>their flight path.</h2>
+            <p>
+              Ask The Verse is being built in public. Read the decisions,
+              inspect the code, and follow the project from prototype to launch.
+            </p>
+            <div class="closing-actions">
+              <a
+                class="button button-primary"
+                href="https://github.com/Ask-The-Verse/Ask-The-Verse"
+              >
+                View on GitHub
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a
+                class="button button-secondary"
+                href="https://github.com/Ask-The-Verse/Ask-The-Verse/tree/main/docs"
+              >
+                Read the docs
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="#top">
+              <span class="brand-mark" aria-hidden="true"><span>ATV</span></span>
+              <span class="brand-name">Ask The Verse</span>
+            </a>
+            <p>
+              An independent open-source project. Not affiliated with or
+              endorsed by Cloud Imperium Games.
+            </p>
+          </div>
+          <div class="footer-links">
+            <div>
+              <strong>Project</strong>
+              <a href="https://github.com/Ask-The-Verse/Ask-The-Verse">Pages and docs</a>
+              <a href="https://github.com/Ask-The-Verse/Ask-The-Verse-Frontend">Frontend</a>
+              <a href="https://github.com/Ask-The-Verse/Ask-The-Verse-Backend">Backend</a>
+              <a href="https://github.com/Ask-The-Verse/Ask-The-Verse/issues">Issues</a>
+              <a href="#roadmap">Roadmap</a>
+            </div>
+            <div>
+              <strong>Documents</strong>
+              <a
+                href="https://github.com/Ask-The-Verse/Ask-The-Verse/blob/main/docs/requirements.md"
+              >Requirements</a>
+              <a
+                href="https://github.com/Ask-The-Verse/Ask-The-Verse/blob/main/docs/capability-system.md"
+              >Capabilities</a>
+              <a
+                href="https://github.com/Ask-The-Verse/Ask-The-Verse/blob/main/docs/security.md"
+              >Security</a>
+            </div>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <span>Built for citizens of the Verse.</span>
+          <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
+      </footer>
+    </div>
+
+    <div
+      class="evidence-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="evidence-title"
+      hidden
+      data-evidence-dialog
+    >
+      <button
+        class="dialog-backdrop"
+        type="button"
+        tabindex="-1"
+        aria-label="Close evidence preview"
+        data-dialog-close
+      ></button>
+      <div class="dialog-panel">
+        <div class="dialog-header">
+          <div>
+            <span class="section-kicker">ILLUSTRATIVE PREVIEW</span>
+            <h2 id="evidence-title">Evidence drawer</h2>
+          </div>
+          <button class="dialog-close" type="button" data-dialog-close>
+            <span class="sr-only">Close evidence preview</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <p>
+          The finished product will connect each material claim to its source,
+          observation time, authority, and applicable game patch.
+        </p>
+        <div class="dialog-source">
+          <span>01</span>
+          <div>
+            <strong>Live game data snapshot</strong>
+            <small>Structured specifications / patch-aware</small>
+          </div>
+          <b>PRIMARY</b>
+        </div>
+        <div class="dialog-source">
+          <span>02</span>
+          <div>
+            <strong>Approved commerce provider</strong>
+            <small>Availability and location / freshness checked</small>
+          </div>
+          <b>SUPPORTING</b>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
